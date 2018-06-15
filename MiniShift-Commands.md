@@ -1,5 +1,5 @@
 ## Access docker containers via Minishift
-    `$minishift ssh -- docker ps`
+    $minishift ssh -- docker ps
 
 ## Minishift Docker daemon
 Access Docker daemon directly without specifying minishift command every time
