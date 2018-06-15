@@ -7,7 +7,8 @@
 
 ## Minishift Docker daemon
 Access Docker daemon directly without specifying minishift command every time
-```$ minishift docker-env
+```
+$ minishift docker-env
 export DOCKER_TLS_VERIFY="1"
 export DOCKER_HOST="tcp://192.168.99.101:2376"
 export DOCKER_CERT_PATH="/Users/john/.minishift/certs"
