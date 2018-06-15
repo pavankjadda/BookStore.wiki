@@ -1,3 +1,7 @@
+## Start, Stop and Delete Minishift VM
+    $minishift start
+    $minishift stop
+    $minishift delete
 ## Access docker containers via Minishift
     $minishift ssh -- docker ps
 
