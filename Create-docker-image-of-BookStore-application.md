@@ -11,7 +11,7 @@ COPY target/BookStore-*.war /bookstore.war
 CMD ["/usr/bin/java", "-jar", "/bookstore.war"]
 ```
 #Build image  
-`docker build -f Dockerfile -t <registry name>/<image name>:<version> .`
+`docker build -f Dockerfile -t <hub-user>/<image name>:<version> .`
 
 #Push to Registry
 ```
@@ -20,5 +20,5 @@ docker push <hub-user>/<repo-name>:<tag>
 
 #Run Image
 ```
-docker run bookstore
+docker run <hub-user>/<repo-name>
 ```
