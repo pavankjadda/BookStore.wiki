@@ -18,5 +18,5 @@ $ minishift docker-env
  $sudo launchctl load /Library/LaunchDaemons/org.jenkins-ci.plist
 
  // Stop Jenkins Server
- #sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
+ $sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist
 ```
