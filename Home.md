@@ -1,1 +1,6 @@
-Welcome to the BookStore wiki!
+### BookStore project demonstrates Jenkins multibranch pipeline set up with Docker, OpenShift
+
+
+-  [Dockerize Java Application](Create-docker-image-of-BookStore-application): Explains the process and **Dockerfile** configuration to build docker image from jar file
+-  [MiniShift Commands](MiniShift-Commands): Displays frequently used mini shift commands
+
