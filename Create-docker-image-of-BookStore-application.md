@@ -25,7 +25,7 @@ docker run <hub-user>/<repo-name>
 
 ### Integrated Docker Registry commands:
 ```
-sudo docker build -f Dockerfile -t $(minishift openshift registry)/myproject/bookstore:latest .
-sudo docker tag bookstore $(minishift openshift registry)/myproject/bookstore:latest
-docker push $(minishift openshift registry)/myproject/bookstore:latest
+docker build -f Dockerfile -t $(minishift openshift registry)/myproject/bookstore:latest .
+docker tag  docker.io/bookstore  $(minishift openshift registry)/myproject/bookstore:latest
+docker push   $(minishift openshift registry)/myproject/bookstore:latest
 ```
