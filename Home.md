@@ -4,4 +4,5 @@
 -  [Dockerize Java Application](Create-docker-image-of-BookStore-application): Explains the process and **Dockerfile** configuration to build docker image from jar file
 -  [MiniShift Commands](MiniShift-Commands): Displays frequently used mini shift commands
 -  [Jenkins Commands for macOS](Jenkins-Commands-on-macOS)
+-  [Using the OpenShift Client Binary](Using-the-OpenShift-Client-Binary-(oc))
 
