@@ -12,7 +12,7 @@ Logging Into the Cluster
 ```
 $ oc login -u system:admin
 ```
-Deploying a Sample Application
+### Deploying a Sample Application
 
 OpenShift provides various sample applications, such as templates, builder applications, and quickstarts. The following steps describe how to deploy a sample Node.js application from the command line.
 
