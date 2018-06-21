@@ -5,7 +5,7 @@
 
 
 
-## Examples:
+### Examples:
   #### Check if default Docker registry ("docker-registry") has been created
   `oc adm registry --dry-run`
   
@@ -15,8 +15,6 @@
   #### Create a registry with two replicas if it does not exist
  ` oc adm registry --replicas=2`
   
-  #### Use a different registry image
-  `oc adm registry --images=myrepo/docker-registry:mytag`
-  
-  #### Enforce quota and limits on images
-   `  oc adm registry --enforce-quota`
+
+## Login into docker registry
+ 
