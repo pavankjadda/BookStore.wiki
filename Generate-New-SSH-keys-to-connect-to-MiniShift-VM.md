@@ -11,7 +11,7 @@ $ssh docker@192.168.64.3 mkdir -p .ssh
 
 #### Finally append a's new public key to docker@192.168.64.3:.ssh/authorized_keys and enter docker user's password one last time:
 ```
-$cat minishift_rsa.pub | ssh docker@192.168.64.3 'cat >> .ssh/authorized_keys'
+$cat .ssh/minishift_rsa.pub | ssh docker@192.168.64.3 'cat >> .ssh/authorized_keys'
 ```
 
 #### Now you can SSH into guest with out password
