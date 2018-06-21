@@ -5,4 +5,5 @@
 -  [MiniShift Commands](MiniShift-Commands): Displays frequently used mini shift commands
 -  [Jenkins Commands for macOS](Jenkins-Commands-on-macOS)
 -  [Using the OpenShift Client Binary](Using-the-OpenShift-Client-Binary-(oc))
+-  [Generate New SSH keys to connect to MiniShift VM](Generate-New-SSH-keys-to-connect-to-MiniShift-VM)
 
