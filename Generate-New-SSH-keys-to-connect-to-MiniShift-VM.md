@@ -18,12 +18,7 @@ $cat .ssh/minishift_rsa.pub | ssh docker@192.168.64.3 'cat >> .ssh/authorized_ke
 ```
 $ssh docker@192.168.64.3
 ```
-#### Set permissions on Guest machine
+#### Set permissions on Guest machine (192.168.64.3)
 ```
 $cat .ssh/minishift_rsa.pub | ssh docker@192.168.64.3 'cat >> .ssh/authorized_keys'
 ```
-
-### Note: 
-- Put the public key in .ssh/authorized_keys2
-- Change the permissions of .ssh to 700
-- Change the permissions of .ssh/authorized_keys2 to 640
