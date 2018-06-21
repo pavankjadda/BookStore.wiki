@@ -14,11 +14,12 @@ $ssh docker@192.168.64.3 mkdir -p .ssh
 $cat .ssh/minishift_rsa.pub | ssh docker@192.168.64.3 'cat >> .ssh/authorized_keys'
 ```
 
+#### Set permissions on Guest machine (192.168.64.3)
+```
+$ssh docker@192.168.0.11 "chmod 700 .ssh; chmod 640 .ssh/authorized_keys"
+```
+
 #### Now you can SSH into guest with out password
 ```
 $ssh docker@192.168.64.3
-```
-#### Set permissions on Guest machine (192.168.64.3)
-```
-$cat .ssh/minishift_rsa.pub | ssh docker@192.168.64.3 'cat >> .ssh/authorized_keys'
 ```
