@@ -7,5 +7,5 @@
 -  [Using the OpenShift Client Binary](Using-the-OpenShift-Client-Binary-(oc))
 -  [Generate New SSH keys to connect to MiniShift VM](Generate-New-SSH-keys-to-connect-to-MiniShift-VM)
 -  [Start Docker Registry](Start-Docker-Registry)
--  [Use OpenShift free account by RedHat]()
+-  [Use OpenShift free account by RedHat](Use-Free-Open-Shift-account-by-Redhat)
 
