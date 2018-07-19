@@ -20,7 +20,7 @@ Start OpenShift cluster on CentOS 7 using OpenShift Origin
 
 ## Step 2: Installing OpenShift
 1.	OpenShift Origin depends on origin-docker-excluder. The current version of OpenShift Origin, 3.10, doesn't have a corresponding origin-docker-excluder.
-2.	Download the 3.9 release of OpenShift Origin: https://github.com/openshift-ansible/archive/openshift-ansible-3.9
+2.	Download the 3.9 release of OpenShift Origin. Clone the repository from Github. `git clone https://github.com/openshift/openshift-ansible.git --branch release-3.9`
 3.	Unzip the archive, cd into the directory and run the following commands to install openshift (These commands may take a while):
 	`sudo ansible-playbook -i inventory/hosts.localhost playbooks/prerequisites.yml`
 	
