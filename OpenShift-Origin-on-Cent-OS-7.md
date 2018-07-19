@@ -9,10 +9,10 @@ Start OpenShift cluster on CentOS 7 using OpenShift Origin
  required to install OpenShift.
 3.	Install prerequisite packages:
 	`yum -y install docker git ansible pyOpenSSL python-cryptography python-lxml java-1.8.0-openjdk-headless patch httpd-tools origin-docker-excluder awscli`
-4.	Create a separate CentOS user account for creating projects: useradd <username>
-5.	Add above user to sudoers (add to wheel group: usermod -a -G wheel <username>)
-6.	Configure /etc/hosts file: add line `"host ip-addr    hostname console console.localhost"`
-7.	Modify Openshift subdomain in master-config.yaml (should be located at /etc/origin/master/master-config.yaml). Openshift provides DNS naming for services that can be accessed by the domain name. 
+4.	Create a separate CentOS user account for creating projects: `useradd <username>`
+5.	Add above user to sudoers (add to wheel group: `usermod -a -G wheel <username>`)
+6.	Configure /etc/hosts file: add line `"<host ip-addr>    <hostname> console console.localhost"`
+7.	Modify Openshift subdomain in master-config.yaml (should be located at /etc/origin/master/master-config.yaml). Openshift provides DNS naming for services that can be accessed by the domain name. **I couldn't find this file**
           
              `routingConfig:`
              `subdomain: dev.bcmcgroup.com`
