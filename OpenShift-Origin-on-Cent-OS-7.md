@@ -7,24 +7,26 @@ Start OpenShift cluster on CentOS 7 using OpenShift Origin
          centos-release-openshift-origin repo provides origin-docker-excluder package
          epel repo provides newer ansible package than is provided in default CentOS repositories, which is 
  required to install OpenShift.
-3.	Install prerequisite packages:
-	`yum -y install docker git ansible pyOpenSSL python-cryptography python-lxml java-1.8.0-openjdk-headless patch httpd-tools origin-docker-excluder awscli`
+3.	Install prerequisite packages:  
+`yum -y install docker git ansible pyOpenSSL python-cryptography python-lxml java-1.8.0-openjdk-headless patch httpd-tools origin-docker-excluder awscli`
 4.	Create a separate CentOS user account for creating projects: `useradd <username>`
 5.	Add above user to sudoers (add to wheel group: `usermod -a -G wheel <username>`)
-6.	Configure /etc/hosts file: add line `"<host ip-addr>    <hostname> console console.localhost"`
-7.	Modify Openshift subdomain in master-config.yaml (should be located at /etc/origin/master/master-config.yaml). Openshift provides DNS naming for services that can be accessed by the domain name. **I couldn't find this file**
-          
-             `routingConfig:`
-             `subdomain: dev.bcmcgroup.com`
-               `https://docs.openshift.com/enterprise/3.0/install_config/install/deploy_router.html#customizing-the-default-routing-subdomain`
+6.	Configure /etc/hosts file: add line `<host ip-addr>    <hostname> console console.localhost`
+7.	Modify Openshift subdomain in master-config.yaml (should be located at /etc/origin/master/master-config.yaml). Openshift provides DNS naming for services that can be accessed by the domain name. **I couldn't find this file** 
+```
+    routingConfig:
+    subdomain: dev.bcmcgroup.com
+    https://docs.openshift.com/enterprise/3.0/install_config/install/deploy_router.html#customizing-the-default-routing-subdomain
+```
+
 
 ## Step 2: Installing OpenShift
 1.	OpenShift Origin depends on origin-docker-excluder. The current version of OpenShift Origin, 3.10, doesn't have a corresponding origin-docker-excluder.
 2.	Download the 3.9 release of OpenShift Origin. Clone the repository from Github. `git clone https://github.com/openshift/openshift-ansible.git --branch release-3.9`
 3.	Unzip the archive, cd into the directory and run the following commands to install openshift (These commands may take a while):
-	`sudo ansible-playbook -i inventory/hosts.localhost playbooks/prerequisites.yml`
-	
-    `sudo ansible-playbook -i inventory/hosts.localhost playbooks/deploy_cluster.yml`
+`  
+sudo ansible-playbook -i inventory/hosts.localhost playbooks/prerequisites.yml`  
+`sudo ansible-playbook -i inventory/hosts.localhost playbooks/deploy_cluster.yml`
 
 ## Step 3: Setting up your project
 1.	Login as the non-root user created in Step 1 
