@@ -43,7 +43,7 @@ sudo ansible-playbook -i inventory/hosts.localhost playbooks/prerequisites.yml`
 6.	Try executing: `oadm policy add-scc-to-user anyuid -z default` , if you get access issue execute following commands.
 ``` 
 	$ oc login -u system:admin
-	$ oc adm policy add-cluster-role-to-user cluster-admin admin
+	$ oc adm policy add-cluster-role-to-user cluster-admin <developer>
 ```
 7.	The alternative (positive confirmation) method is to add the policy by hand as follows:
 8.	Execute: `sudo oc edit scc anyuid`
