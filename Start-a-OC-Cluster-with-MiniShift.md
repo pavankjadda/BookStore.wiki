@@ -6,7 +6,7 @@ Start up an OpenShift cluster:
 
 ```
 minishift addons enable xpaas
-minishift start --memory=10240 --vm-driver=virtualbox
+minishift start --memory=10240 --cpus=4 --vm-driver=virtualbox
 oc login -u developer
 ```
 
