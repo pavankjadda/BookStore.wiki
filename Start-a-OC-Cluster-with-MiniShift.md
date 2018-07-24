@@ -28,5 +28,5 @@ $ minishift oc-env
  <Execute output of this command to get access to oc environment>
 
 $ oc login -u system:admin
-$ oc adm policy add-cluster-role-to-user cluster-admin <developer>
+$ oc adm policy add-cluster-role-to-user cluster-admin <username>
 ```
