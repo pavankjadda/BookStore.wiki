@@ -16,13 +16,13 @@ $ brew install ansible
 ```
 $ ssh -i "<Path to your KeyValue Certificate>" centos@<IPV4 address of the master node>
 ```
-9. Now add these IP Addresses in your machine (update `/etc/hosts`). Add following contents to hosts files
+9. Now add these IP Addresses in your machine by adding following content to `/etc/hosts` files
 ```
 <Worker1 IP Address>  openshiftworker1
 <Worker2 IP Address>  openshiftworker2
 <Master IP Address> openshiftmaster
 ``` 
-10. Repeat steps 8 for all EC2 instances available on EC2 Dashboard for this project
+10. Repeat step 8 for all EC2 instances available on EC2 Dashboard for this project
 11. Now clone openshift-ansible using following commands
 ```
 $ git clone https://github.com/openshift/openshift-ansible.git
