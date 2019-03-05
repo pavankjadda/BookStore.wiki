@@ -50,4 +50,4 @@ $ oc get nodes
 $ sudo htpasswd -b /etc/openshift/openshift-passwd admin <your_pass>
 ```
 17. You should be able to access OpenShift Web console with following URL
-`https://<public-master-dns-name>:8443`
+[https://<public-master-dns-name>:8443](https://<public-master-dns-name>:8443)
