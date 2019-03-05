@@ -1,32 +1,30 @@
 ```
-[OSEv3:children]
-masters
-etcd
-nodes
+---
+- hosts: nodes
+  gather_facts: no
+  pre_tasks:
+    - name: 'install python2'
+      raw: sudo yum install -y python
 
-[OSEv3:vars]
-ansible_ssh_user=centos
-ansible_sudo=true
-ansible_become=true
+  tasks:
 
-deployment_type=origin
-os_sdn_network_plugin_name='redhat/openshift-ovs-multitenant'
-openshift_install_examples=true
+    - name: upgrade packages
+      yum: state=latest name={{ item }}
+      with_items:
+        - docker
+        - NetworkManager
 
-openshift_docker_options='--selinux-enabled --insecure-registry 172.30.0.0/16'
-openshift_master_identity_providers=[{'name': 'htpasswd_auth', 'login': 'true', 'challenge': 'true', 'kind': 'HTPasswdPasswordIdentityProvider', 'filename': '/etc/openshift/openshift-passwd'}]
-openshift_disable_check=disk_availability,docker_storage,memory_availability
+    - name: enable network-manager
+      shell: systemctl enable NetworkManager && systemctl start NetworkManager
 
-[masters]
-master-host-name
+    - name: docker storage conf file
+      copy:
+        content: "DEVS=/dev/xvdb\nVG=docker-vg\n"
+        dest: /etc/sysconfig/docker-storage-setup
 
-[etcd]
-master-host-name
+    - name: docker-storage-setup
+      shell: docker-storage-setup
 
-[nodes]
-master-host-name openshift_node_labels="{'region':'infra','zone':'east'}" openshift_schedulable=true
-worker1-host-name openshift_node_labels="{'region': 'primary', 'zone': 'east'}"
-worker2-host-name openshift_node_labels="{'region': 'primary', 'zone': 'east'}"
-
-
+    - name: enable docker
+      shell: systemctl enable docker && systemctl start docker
 ```
