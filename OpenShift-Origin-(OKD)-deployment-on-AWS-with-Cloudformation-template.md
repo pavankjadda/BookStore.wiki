@@ -41,3 +41,13 @@ $ ansible-playbook -i ansibleopenshiftsysdighost --key-file "<certifcate name>" 
 ```
 $ ansible-playbook -i ansibleopenshiftsysdighost --key-file  "<certifcate name>" openshift-ansible/playbooks/deploy_cluster.yml -e openshift_disable_check=package_version,disk_availability,memory_availability
 ```
+15. Once it's done, SSH into master node and see list of nodes
+```
+$ oc get nodes
+```
+16. Set the admin password for OpenShift web console
+```
+$ sudo htpasswd -b /etc/openshift/openshift-passwd admin <your_pass>
+```
+17. You should be able to access OpenShift Web console with following URL
+https://<public-master-dns-name>:8443
