@@ -18,15 +18,15 @@ openshift_master_identity_providers=[{'name': 'htpasswd_auth', 'login': 'true', 
 openshift_disable_check=disk_availability,docker_storage,memory_availability
 
 [masters]
-master-host-name
+openshiftmaster
 
 [etcd]
-master-host-name
+openshiftmaster
 
 [nodes]
-master-host-name openshift_node_labels="{'region':'infra','zone':'east'}" openshift_schedulable=true
-worker1-host-name openshift_node_labels="{'region': 'primary', 'zone': 'east'}"
-worker2-host-name openshift_node_labels="{'region': 'primary', 'zone': 'east'}"
+openshiftmaster openshift_node_labels="{'region':'infra','zone':'east'}" openshift_schedulable=true
+openshiftworker1 openshift_node_labels="{'region': 'primary', 'zone': 'east'}"
+openshiftworker2 openshift_node_labels="{'region': 'primary', 'zone': 'east'}"
 
 
 ```
