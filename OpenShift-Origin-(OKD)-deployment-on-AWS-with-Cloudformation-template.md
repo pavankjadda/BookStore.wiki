@@ -10,7 +10,8 @@ aws cloudformation create-stack  --region <your_region_name>  --stack-name <your
 ```
 $ brew install ansible
 ```
-6. Create file `prepare.yml` in your project directory and file content shown [here](https://github.com/pavankjadda/BookStore/wiki/prepare.yml).
+6. Create a file `prepare.yml` in your project directory and file content shown [here](https://github.com/pavankjadda/BookStore/wiki/prepare.yml).
+7. Create a file named `ansibleopenshiftsysdighost ` with the content from [here](https://github.com/pavankjadda/BookStore/wiki/AnsibleOpenshiftSysdighost)
 7. Go to [EC2 Dashboard](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Home:) and click on running instances. Select `openshift-master` and click on Security Group (first one). Add Inbound firewall rule with type as `All traffic` to connect from your current IP Address.
 8. Now select openshift-master instance again and copy IPV4 address. Try to SSH into host from your localhost
 ```
