@@ -26,7 +26,7 @@ $ ssh -i "<Path to your KeyValue Certificate>" centos@<IPV4 address of the maste
 <Worker2 IP Address>  openshiftworker2
 <Master IP Address> openshiftmaster
 ``` 
-13. Repeat step 8 for all EC2 instances available on EC2 Dashboard for this project
+13. Skip step 14 if you have `ansible` installed
 
 14. Now clone openshift-ansible using following commands
 ```
