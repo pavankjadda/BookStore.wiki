@@ -12,7 +12,7 @@ $ brew install ansible
 ```
 6. Create a file `prepare.yml` in your project directory and file content shown [here](https://github.com/pavankjadda/BookStore/wiki/prepare.yml).
 7. Create a file named `ansibleopenshiftsysdighost ` with the content from [here](https://github.com/pavankjadda/BookStore/wiki/AnsibleOpenshiftSysdighost)
-8.Go to `/Users/<username>/.ssh/known_hosts` on macOS and delete contents related previous cluster installation. If you do not have any entries related previous cluster, go to step 14
+8. Go to `/Users/<username>/.ssh/known_hosts` on macOS and delete contents related previous cluster installation. If you do not have any entries related previous cluster, go to step 14
 9. Go to [EC2 Dashboard](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Home:) and click on running instances. Select `openshift-master` and click on Security Group (first one). Add Inbound firewall rule with type as `All traffic` to connect from your current IP Address.
 
 10. Now select openshift-master instance again and copy IPV4 address. Try to SSH into host from your localhost. Repeat this step for openshift-worker1 and openshift-worker2
