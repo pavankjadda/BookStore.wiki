@@ -7,6 +7,11 @@ oc delete deploymentconfigs sonarqube;
 oc delete route sonarqube; 
 oc delete imagestreams sonarqube; 
 
+oc delete service sonarqube-postgresql; 
+oc delete deploymentconfigs sonarqube-postgresql; 
+oc delete route sonarqube-postgresql; 
+oc delete imagestreams sonarqube-postgresql; 
+
 ## Delete Volume and PVC
 oc delete pv sonarqube-data
 oc delete pvc sonarqube-data
