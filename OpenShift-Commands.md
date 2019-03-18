@@ -2,11 +2,13 @@
 
 ## Remove all components for an application like sonarqube
 ```
+## Delete Sonarqube
 oc delete service sonarqube; 
 oc delete deploymentconfigs sonarqube; 
 oc delete route sonarqube; 
 oc delete imagestreams sonarqube; 
 
+## Delete Sonarqube-postgresql
 oc delete service sonarqube-postgresql; 
 oc delete deploymentconfigs sonarqube-postgresql; 
 oc delete route sonarqube-postgresql; 
