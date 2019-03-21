@@ -26,14 +26,8 @@ $ ssh -i "<Path to your KeyValue Certificate>" centos@<IPV4 address of the maste
 <Worker2 IP Address>  openshiftworker2
 <Master IP Address> openshiftmaster
 ``` 
-13. Skip step 14 if you have `ansible` installed
 
-14. Now clone openshift-ansible using following commands
-```
-$ git clone https://github.com/openshift/openshift-ansible.git
-$ cd openshift-ansible
-$ git checkout origin/release-3.9
-``` 
+14. Download openshift-ansible from [here](https://github.com/openshift/openshift-ansible/releases/tag/openshift-ansible-3.9.74-1) and rename the folder to `openshift-ansible`
 15. Now Run the prepare playbook with the following command
 ```
 $ ansible-playbook prepare.yml -i "ansibleopenshiftsysdighost" --key-file "<certifcate name>"
