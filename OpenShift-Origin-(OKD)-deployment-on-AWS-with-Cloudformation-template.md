@@ -1,6 +1,6 @@
 ### OpenShift deployment on AWS with Cloudformation template
-1. Create a directory for this project like `OpenSHiftDemo`
-2. Create a KeyValue pair to access EC2 instances that will be created in the next steps. Make sure to download the `<keyvaluename>.pem` and store it in a safe place
+1. Create a directory for this project like `OpenShiftDemo` and make sure to save use this in all steps and save all files here.
+2. Create a KeyValue pair to access EC2 instances that will be created in the next steps. Make sure to download the `<keyvaluename>.pem` and store it in your project directory
 3. Create and upload [Cloud Formation Template](https://github.com/pavankjadda/BookStore/wiki/CloudFormationTemplateOpenShift.yaml) to S3
 4. Create Cloud Formation OpenShift cluster with following command. This may take a while
 ```
