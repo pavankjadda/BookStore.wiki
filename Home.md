@@ -1,7 +1,7 @@
 # BookStore project demonstrates Jenkins multibranch pipeline set up inside OpenShift
 
 ### OpenShift Origin(OKD) on AWS 
--  [OpenShift Origin (OKD) deployment on AWS with Cloudformation template](OpenShift-Origin-(OKD)-deployment-on-AWS-with-Cloudformation-template-(Execute-from-macOS-machine))
+-  [OpenShift Origin (OKD) deployment on AWS with Cloudformation template (Execute from macOS machine)](OpenShift-Origin-(OKD)-deployment-on-AWS-with-Cloudformation-template-(Execute-from-macOS-machine))
 
 ### Use OpenShift Origin on CentOS7 
 -  [OpenShift Origin on Cent OS 7](OpenShift-Origin-on-Cent-OS-7)
