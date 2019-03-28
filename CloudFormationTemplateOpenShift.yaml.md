@@ -15,9 +15,7 @@ Mappings:
 #########
   RegionMap:
     us-east-1:
-      CentOS7: "ami-ae7bfdb8"
-    us-east-2:
-      CentOS7: "ami-9cbf9bf9"
+      CentOS7: "ami-02eac2c0129f6376b"
 
 Resources:
 ##########
@@ -71,7 +69,7 @@ Resources:
       Tags:
       - Key: Name
         Value: openshift-master
-      InstanceType: t2.medium
+      InstanceType: t2.2xlarge
       KeyName: !Ref KeyName
       AvailabilityZone: !Ref AvailabilityZone
       NetworkInterfaces:
@@ -88,7 +86,7 @@ Resources:
       Tags:
       - Key: Name
         Value: openshift-worker1
-      InstanceType: t2.medium
+      InstanceType: t2.2xlarge
       KeyName: !Ref KeyName
       AvailabilityZone: !Ref AvailabilityZone
       NetworkInterfaces:
@@ -105,7 +103,7 @@ Resources:
       Tags:
       - Key: Name
         Value: openshift-worker2
-      InstanceType: t2.medium
+      InstanceType: t2.2xlarge
       KeyName: !Ref KeyName
       AvailabilityZone: !Ref AvailabilityZone
       NetworkInterfaces:
