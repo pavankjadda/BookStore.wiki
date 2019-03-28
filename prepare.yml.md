@@ -8,7 +8,7 @@
 
   tasks:
 
-    - name: upgrade packages
+    - name: install the latest version of Docker
       yum: state=latest name={{ item }}
       with_items:
         - docker
@@ -27,4 +27,12 @@
 
     - name: enable docker
       shell: systemctl enable docker && systemctl start docker
+
+    - name: Add repository
+      yum_repository:
+        name: okd
+        description: OKD 311 repo
+        baseurl: https://rpms.svc.ci.openshift.org/openshift-origin-v3.11/
+        gpgcheck: no
+
 ```
