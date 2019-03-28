@@ -33,10 +33,10 @@ $ ls
 ```
 
 10. Add Cluster Id (Stack Name) as a tag to all instances(nodes), VPC, Security groups and Subnets in EC2 console. Use following values as key value pair
-```
-Key = kubernetes.io/cluster/egis
-Value = owned
-```
+
+Key = **kubernetes.io/cluster/egi**s
+Value = **owned**
+
 10. Run the prepare.yml script
 ```
 ansible-playbook prepare.yml -i inventory --key-file <ssh_key.pem>
