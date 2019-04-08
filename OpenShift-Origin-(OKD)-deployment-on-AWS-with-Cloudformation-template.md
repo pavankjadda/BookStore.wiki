@@ -1,0 +1,1 @@
+OpenShift Origin (OKD) deployment on AWS with Cloudformation template
