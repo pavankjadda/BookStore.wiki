@@ -20,7 +20,7 @@ openshift_master_cluster_hostname=<Master Node DNS Name>
 openshift_disable_check=disk_availability,docker_storage,memory_availability
 openshift_hosted_router_selector='node-role.kubernetes.io/infra=true'
 
-openshift_clusterid=egis
+openshift_clusterid=demoproject
 # AWS (Using API Credentials)
 openshift_cloudprovider_kind=aws
 openshift_cloudprovider_aws_access_key=<access_key>
