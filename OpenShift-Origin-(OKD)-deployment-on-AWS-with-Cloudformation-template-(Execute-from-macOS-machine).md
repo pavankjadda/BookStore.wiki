@@ -34,7 +34,7 @@ $ ansible-playbook prepare.yml -i "ansibleopenshiftsysdighost" --key-file "<cert
 ```
 16. Install OpenShift Prerequisites with following command
 ```
-$ ansible-playbook -i ansibleopenshiftsysdighost --key-file "<certifcate name>" "/Users/pjadda/Downloads/USCIS-EGIS/openshift-ansible/playbooks/prerequisites.yml"
+$ ansible-playbook -i ansibleopenshiftsysdighost --key-file "<certifcate name>" "/Users/pjadda/Downloads/demoproject/openshift-ansible/playbooks/prerequisites.yml"
 ```
 17. Deploy OpenShift with the following command. This may take a while
 ```
