@@ -29,7 +29,7 @@ $ git checkout release-3.11
 9. The directory structure should be like below on master node home directory
 ```
 $ ls
- egis-key.pem  inventory  openshift-ansible  prepare.yml
+ demoproject-key.pem  inventory  openshift-ansible  prepare.yml
 ```
 
 10. Add Cluster Id (Stack Name) as a tag to all instances(nodes), VPC, Security groups and Subnets in EC2 console. Use following values as key value pair
