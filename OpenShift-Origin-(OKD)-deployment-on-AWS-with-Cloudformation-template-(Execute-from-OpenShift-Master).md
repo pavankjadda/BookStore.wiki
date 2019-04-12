@@ -20,7 +20,7 @@ $ yum -y install git
 $ yum install epel-release
 $ yum -y install python-pip
 
-$ pip install ansible
+$ pip install ansible==2.6.5
 
 $ git clone https://github.com/openshift/openshift-ansible
 $ cd openshift-ansible
